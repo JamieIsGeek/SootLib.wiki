@@ -22,9 +22,6 @@ Once you have done this you can then add the dependancy to your project.
 </dependency>
 ```
 
-### Make sure to replace `RELEASE` with the latest GitHub release tag, it can either be found on the README.md or on https://jitpack.io/#JamieIsGeek/SootLib/
-
-
 ## Gradle
 To integrate this with a gradle project you gotta add the JitPack repo to your build.gradle
 ```
