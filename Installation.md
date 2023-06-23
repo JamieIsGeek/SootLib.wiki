@@ -24,7 +24,7 @@ Once you have done this you can then add the dependancy to your project.
 
 ## Gradle
 To integrate this with a gradle project you gotta add the JitPack repo to your build.gradle
-```
+```kt
 allprojects {
     repositories {
         maven { url 'https://jitpack.io' }
@@ -33,7 +33,7 @@ allprojects {
 ```
 
 Once you have done that you can then add the dependancy to your build.gradle:
-```
+```kt
 dependencies {
     compileOnly 'com.github.JamieIsGeek:SootLib:RELEASE'
 }
